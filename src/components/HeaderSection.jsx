@@ -16,7 +16,7 @@ function HeaderSection(){
         }
     }
     const AddWidgets=()=>{
-        alert("This feature is only for admin")
+        alert("Feature coming soon")
     }
     const hanldeLogout=()=>{
         if(userEmail){
@@ -27,15 +27,15 @@ function HeaderSection(){
 
     }
     useEffect(()=>{
-        if(userEmail){
+       
             setMessage(true)
-        }
+    
     },[])
     return(
         <>
-<header className="border-b ml-21  shadow border-gray-300">
-    <div className="flex justify-start  md:justify-between flex-wrap p-2  items-center">
-        <div className="m-3  font-sans">
+<header className="border-b fixed top-0 left-20 right-0 bg-white  z-50 border-gray-300">
+    <div className="flex justify-start    md:justify-between flex-wrap p-2  items-center">
+        <div className="  font-sans">
             <h1 className="text-xs md:text-sm font-bold">Hi, {userEmail}</h1>
             <p className="text-xs mt-1">Welcome back, You have new updates and notifications. 
 </p>

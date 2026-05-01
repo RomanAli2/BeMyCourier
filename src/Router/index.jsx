@@ -4,6 +4,7 @@ import ForgetPassword from "../LoginPages/forgetPassword";
 import Otp from "../LoginPages/OTP";
 import Dashboard from "../Dashboard/Dashboard";
 import HomePage from "../Pages/HomePage";
+import CategoriesPage from "../Pages/CategoriesPage";
 function router() {
   return (
     <BrowserRouter>
@@ -11,8 +12,9 @@ function router() {
         <Route path="/" element={<Login/>} />
         <Route path="/forgetPassword" element={<ForgetPassword/>} />
         <Route path="/Otp" element={<Otp/>} />
-        <Route path="/Dashboard"  element={<Dashboard/>}>
-        <Route index element={<HomePage/>} />
+        <Route  element={<Dashboard/>}>
+        <Route  path="/Dashboard" index element={<HomePage/>} />
+        <Route element={<CategoriesPage/>} path="/Categories"/>
         
 
         </Route>

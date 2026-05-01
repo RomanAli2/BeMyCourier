@@ -42,7 +42,7 @@ function Sidebar() {
 
             {/* Tooltip */}
             {isHover === item.name && (
-              <span className="absolute left-16 bg-black text-white text-xs px-2 py-1 rounded-md whitespace-nowrap">
+              <span className="absolute z-50 left-16 mt-4 bg-black text-white text-xs px-2 py-1 rounded-md whitespace-nowrap">
                 {item.name}
               </span>
             )}
