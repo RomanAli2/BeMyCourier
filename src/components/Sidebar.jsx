@@ -4,7 +4,7 @@ import { NavLink } from "react-router-dom";
 const menuItems = [
   { name: "Dashboard", path: "/Dashboard", icon: "fa-house" },
   { name: "Categories", path: "/Categories", icon: "fa-layer-group" },
-  { name: "Package", path: "/Package", icon: "fa-box" },
+  { name: "Package", path: "/Packages", icon: "fa-box" },
   { name: "Trip", path: "/Trip", icon: "fa-plane" },
   { name: "Orders", path: "/Orders", icon: "fa-cart-shopping" },
   { name: "Users", path: "/Users", icon: "fa-users" },
