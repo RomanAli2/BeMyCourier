@@ -8,91 +8,83 @@ import '../App.css'
     const [Trips,setTrips] =useState([
   {
     id: 1,
-    title: "Eye Shades",
-    pickup: "Islamabad, Pakistan",
-    dropoff: "Australia",
+    title: "Solo Tour Canada",
+    departure: "Atlanta, GA",
+    spaceAvailable: "56kg",
+    pricePerKg: "$12",
     deliveryDate: "22 Sep 2025",
     offerRequest: 213,
     value: "$32",
-    image:
-      "https://clazonabeauty.com/cdn/shop/files/Slide19.jpg?v=1740661329",
   },
   {
     id: 2,
-    title: "Zara Jewellery",
-    pickup: "Lahore, Pakistan",
-    dropoff: "Canada",
+    title: "Solo Tour Australia",
+    departure: "Atlanta, GA",
+    spaceAvailable: "56kg",
+    pricePerKg: "$12",
     deliveryDate: "25 Sep 2025",
     offerRequest: 180,
     value: "$45",
-    image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu5k0fhUM3cjCqujASaOVIdb-2bqhdA5PIZQ&s",
   },
   {
     id: 3,
-    title: "Clothes",
-    pickup: "Karachi, Pakistan",
-    dropoff: "Germany",
+    title: "Solo Tour Germany",
+    departure: "Atlanta, GA",
+    spaceAvailable: "56kg",
+    pricePerKg: "$12",
     deliveryDate: "28 Sep 2025",
     offerRequest: 156,
     value: "$67",
-    image:
-      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab",
   },
   {
     id: 4,
-    title: "Gaming Console",
-    pickup: "Multan, Pakistan",
-    dropoff: "Dubai",
+    title: "Solo Tour Dubai",
+    departure: "Atlanta, GA",
+    spaceAvailable: "56kg",
+    pricePerKg: "$12",
     deliveryDate: "30 Sep 2025",
     offerRequest: 298,
     value: "$54",
-    image:
-      "https://images.unsplash.com/photo-1542751371-adc38448a05e",
   },
   {
     id: 5,
-    title: "Girl Shoes",
-    pickup: "Peshawar, Pakistan",
-    dropoff: "Turkey",
+    title: "Solo Tour Turkey",
+    departure: "Atlanta, GA",
+    spaceAvailable: "56kg",
+    pricePerKg: "$12",
     deliveryDate: "03 Oct 2025",
     offerRequest: 132,
     value: "$29",
-    image:
-      "https://i.pinimg.com/736x/8a/c2/43/8ac243946c040e035a707dbe76bef5e2.jpg",
   },
   {
     id: 6,
-    title: "Perfume",
-    pickup: "Faisalabad, Pakistan",
-    dropoff: "United Kingdom",
+    title: "Solo Tour UK",
+    departure: "Atlanta, GA",
+    spaceAvailable: "56kg",
+    pricePerKg: "$12",
     deliveryDate: "06 Oct 2025",
     offerRequest: 201,
     value: "$38",
-    image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUUo6uV8xCypw-5NVGw9homIpiViuz1LCwrg&s",
   },
   {
     id: 7,
-    title: "Sports Watch",
-    pickup: "Quetta, Pakistan",
-    dropoff: "USA",
+    title: "Solo Tour USA",
+    departure: "Atlanta, GA",
+    spaceAvailable: "56kg",
+    pricePerKg: "$12",
     deliveryDate: "10 Oct 2025",
     offerRequest: 264,
     value: "$73",
-    image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOeibI-qLMt0f2NSrGmW7uNBA6IDIhNzBvPA&s",
   },
   {
     id: 8,
-    title: "Makeup Kit",
-    pickup: "Rawalpindi, Pakistan",
-    dropoff: "France",
+    title: "Solo Tour France",
+    departure: "Atlanta, GA",
+    spaceAvailable: "56kg",
+    pricePerKg: "$12",
     deliveryDate: "14 Oct 2025",
     offerRequest: 175,
     value: "$41",
-    image:
-      "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9",
   },
 ]);
 const [iditem,setid]=useState(null)
@@ -133,9 +125,9 @@ const [ShowCards,setShowCards]=useState(false)
         <span>
             <h1 className="text-2xl font-bold ">Trips</h1>
         </span>
-       
+    
         </div>
-       
+      
 
         <div className="bg-gray-200/85 h-25  rounded-md m-3">
         <div className="p-3 flex justify-between items-center">
@@ -161,11 +153,7 @@ const [ShowCards,setShowCards]=useState(false)
       className="bg-white shadow-lg rounded-2xl overflow-hidden border border-gray-200  transition-all duration-300"
     >
     
-      <img
-        src={item.image}
-        alt={item.title}
-        className="w-full h-45 object-cover"
-      />
+    
 
       {/* Content */}
       <div className="p-4 space-y-2">
@@ -174,12 +162,12 @@ const [ShowCards,setShowCards]=useState(false)
         </h1>
 
         <p className="text-sm text-gray-500">
-          Pick Up: {item.pickup}
+         Value: {item.value}
         </p>
 
         <div className="flex justify-between text-sm mt-3">
           <span className="bg-blue-100 text-blue-700 px-2 py-1 rounded-lg">
-            Drop Off: {item.dropoff}
+            Departure: {item.departure}
           </span>
 
           <span className="bg-yellow-100 text-yellow-700 px-2 py-1 rounded-lg">
@@ -218,11 +206,11 @@ const [ShowCards,setShowCards]=useState(false)
     <thead>
       <tr className="bg-gray-100 text-gray-700 text-sm">
         <th className="p-3 text-left">ID</th>
-        <th className="p-3 text-left">Image</th>
-        <th className="p-3 text-left">Name</th>
-        <th className="p-3 text-left">Pick Up</th>
-        <th className="p-3 text-left">Drop Off</th>
-        <th className="p-3 text-left">Delivery Date</th>
+       
+        <th className="p-3 text-left">Title</th>
+        <th className="p-3 text-left">Departure </th>
+        <th className="p-3 text-left">Space Available</th>
+        <th className="p-3 text-left">Price/Kg</th>
         <th className="p-3 text-left">Offer Request</th>
         <th className="p-3 text-left">Value</th>
 
@@ -239,23 +227,17 @@ const [ShowCards,setShowCards]=useState(false)
         >
           <td className="p-3">{item.id}</td>
 
-          <td className="p-3">
-            <img
-              src={item.image}
-              alt={item.title}
-              className="w-12 h-12 rounded-lg object-cover"
-            />
-          </td>
+        
 
           <td className="p-3 font-medium">{item.title}</td>
 
           <td className="p-3 text-gray-500">
-            {item.pickup}
+            {item.departure}
           </td>
 
-          <td className="p-3">{item.dropoff}</td>
+          <td className="p-3">{item.spaceAvailable}</td>
 
-          <td className="p-3">{item.deliveryDate}</td>
+          <td className="p-3">{item.pricePerKg}</td>
 
           <td className="p-3">{item.offerRequest}</td>
           <td className="p-3">{item.value}</td>

@@ -6,10 +6,8 @@ const menuItems = [
   { name: "Categories", path: "/Categories", icon: "fa-layer-group" },
   { name: "Package", path: "/Packages", icon: "fa-box" },
   { name: "Trip", path: "/Trip", icon: "fa-plane" },
-  { name: "Orders", path: "/Orders", icon: "fa-cart-shopping" },
+  { name: "Orders", path: "/Order", icon: "fa-cart-shopping" },
   { name: "Users", path: "/Users", icon: "fa-users" },
-  { name: "Sport Tickets", path: "/SportTickets", icon: "fa-ticket" },
-  { name: "Setting", path: "/Setting", icon: "fa-gear" },
   
 ];
 
@@ -23,12 +21,13 @@ function Sidebar() {
       <img className="w-12 mb-10" src="/logo/Group 2370.png" />
 
       {/* Menu */}
-      <div className="flex flex-col gap-3 md:gap-5">
+      <div className="flex flex-col gap-4 md:gap-7">
         {menuItems.map((item) => (
           <NavLink
             key={item.name}
             to={item.path}
             onMouseEnter={() => setHovered(item.name)}
+          
             onMouseLeave={() => setHovered(null)}
             className={({ isActive }) =>
               `relative flex justify-center items-center  h-10 w-full   rounded-l-full transition ${

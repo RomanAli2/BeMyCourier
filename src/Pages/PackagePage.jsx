@@ -133,13 +133,15 @@ const [ShowCards,setShowCards]=useState(false)
         <span>
             <h1 className="text-2xl font-bold ">Packages</h1>
         </span>
-        <span>
+
+     <span>
             <button onClick={()=>setIsShowPackages(true)}  className="text-white text-sm bg-sky-400 cursor-pointer hover:bg-sky-500 p-2 rounded-md">
-              <i class="fa-solid fa-circle-plus"></i>  Add Packages
+              <i class="fa-solid fa-circle-plus"></i>  Add Package
             </button>
         </span>
+       
         </div>
-        {isShowPackages&&(
+          {isShowPackages&&(
             <div className="fixed inset-0 z-50 bg-black/40 justify-center flex flex-col items-center">
             <div className="bg-blue-500 rounded-t-2xl h-14 w-90 md:w-130 ">
                 <h1 className="m-3 text-white font-bold">Add Packages</h1>
@@ -173,6 +175,7 @@ const [ShowCards,setShowCards]=useState(false)
             </div>
             </div>
         )}
+       
 
         <div className="bg-gray-200/85 h-25  rounded-md m-3">
         <div className="p-3 flex justify-between items-center">
